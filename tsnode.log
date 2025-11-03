@@ -1,0 +1,7 @@
+/home/malhyasa/pdf-bot/src/fillPdf.ts:31
+  throw new Error("Azurite not reachable on 127.0.0.1:10000");
+        ^
+Error: Azurite not reachable on 127.0.0.1:10000
+    at waitForAzurite (/home/malhyasa/pdf-bot/src/fillPdf.ts:31:9)
+    at async ensureContainerAndUploadBlank (/home/malhyasa/pdf-bot/src/fillPdf.ts:35:3)
+    at async Server.<anonymous> (/home/malhyasa/pdf-bot/src/server.ts:69:3)
